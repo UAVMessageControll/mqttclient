@@ -1,4 +1,4 @@
-module information-management-system/mqttclient
+module github.com/UAVMessageControll/mqttclient
 
 go 1.21
 
